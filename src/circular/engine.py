@@ -71,7 +71,7 @@ def run_completion(
     )
 
     try:
-        result = rlm.completion(prompt)
+        result = rlm.completion(prompt, root_prompt=prompt)
     except (BudgetExceededError, TimeoutExceededError, TokenLimitExceededError) as exc:
         elapsed = time.monotonic() - start
         log.warning(
