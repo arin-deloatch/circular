@@ -232,7 +232,7 @@ Framework:
 
 Tests belong in:
 
-```
+```text
 tests/
 ```
 

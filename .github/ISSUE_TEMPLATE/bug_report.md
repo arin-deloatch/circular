@@ -32,7 +32,7 @@ What actually happened. Include any error messages or stack traces.
 
 - OS:
 - Python version (`python --version`):
-- DOCTA version (`uv run circular --version` or git SHA):
+- Circular version (`uv run circular --version` or git SHA):
 
 ## Configuration
 
