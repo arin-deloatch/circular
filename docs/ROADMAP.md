@@ -213,7 +213,7 @@ instead of assuming one model can handle every part of the task.
 
 **Key files to modify:** `config.py`, `providers.py`, `engine.py`, `cli.py`
 
-**Dependencies:** v0.1 complete.
+**Dependencies:** v0.1.5 complete.
 
 **Acceptance criteria:**
 `circular run --provider vllm --model llama3.1-70b --sub-provider ollama --sub-model llama3.2 "complex task"`

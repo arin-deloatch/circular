@@ -40,7 +40,7 @@
 
 ## Checklist
 
-- [ ] `make check` passes locally (format, lint, type-check, security, tests)
+- [ ] `make check` passes locally (format, lint, type-check, tests)
 - [ ] New behavior has tests in `tests/`
 - [ ] Public functions have type hints
 - [ ] No credentials, internal endpoints, or sensitive data introduced

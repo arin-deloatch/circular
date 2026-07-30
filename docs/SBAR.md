@@ -18,9 +18,8 @@ Rather than depending on a specific frontier model, hosted agent product, or thi
 
 The business opportunity is not simply to create another coding agent. It is to create a reusable **local agent execution control plane** for environments where external AI services are unavailable, prohibited, unreliable, or undesirable.
 
-## 
 
-## ---
+---
 
 ## S — Situation
 
@@ -43,7 +42,7 @@ The project is therefore positioned to answer a strategic enterprise question:
 
 > How can an organization obtain useful agentic automation when it must operate entirely on infrastructure and models it controls?
 
-## ---
+---
 
 ## B — Background
 
@@ -321,7 +320,7 @@ Circular is currently an early-stage implementation. Several enterprise capabili
 
 **Mitigation:** Position Circular as an incubation project and validate its architecture through a bounded proof of concept before presenting it as production infrastructure.
 
-## ---
+---
 
 ## R — Recommendation
 
@@ -451,7 +450,7 @@ If these hypotheses are demonstrated, Circular can evolve into a strategic inter
 
 ## 
 
-## ---
+---
 
 ### Recommended Positioning Statement
 
